@@ -1,5 +1,3 @@
-# How to release a new version
-
 This repo follows git flow. To build and deploy the images for a new Nim version:
 
 1. Create a release branch:
