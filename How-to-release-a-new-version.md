@@ -44,3 +44,4 @@ $ git merge develop
 $ git tag 2.2.6
 $ git push --all && git push --tags
 ```
+4. Add the new release to regular builds: https://github.com/nim-lang-ci/docker-images-regular/wiki/How-to-release-a-new-version
