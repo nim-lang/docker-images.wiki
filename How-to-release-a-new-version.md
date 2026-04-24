@@ -39,13 +39,15 @@ let versions = [
 ]
 ```
 
-3. Generate Dockerfiles and the manifest file:
+3. Add the new version to `.github/workflows/22x.yml`.
+
+4. Generate Dockerfiles and the manifest file:
 ```shell
 $ nim -d:ssl r dockerfilesgenerator.nim
 $ nim r libraryfilegenerator.nim
 ```
 
-4. Commit, merge to master, tag the new version, and push:
+5. Commit, merge to master, tag the new version, and push:
 ```shell
 $ git add . && git commit -m "Add 2.2.8" && git checkout master && git merge develop && git tag 2.2.8 && git push --all && git push --tags
 ```
