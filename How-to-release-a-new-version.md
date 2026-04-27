@@ -41,12 +41,19 @@ let versions = [
 
 3. Add the new version to `.github/workflows/22x.yml`.
 
-4. Generate Dockerfiles and the manifest file:
+4. Generate Dockerfiles:
 ```shell
-nim -d:ssl r dockerfilesgenerator.nim && nim r libraryfilegenerator.nim
+nim -d:ssl r dockerfilesgenerator.nim
 ```
 
 5. Commit, merge to master, tag the new version, and push:
 ```shell
 git add . && git commit -m "Add 2.2.8" && git checkout master && git merge develop && git tag 2.2.8 && git push --all && git push --tags
 ```
+
+6. Generate manifest:
+```shell
+nim r libraryfilegenerator.nim
+```
+
+7. Update the manifest in [official-images](https://github.com/docker-library/official-images/).
