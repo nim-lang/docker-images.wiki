@@ -43,7 +43,7 @@ let versions = [
 
 4. Generate Dockerfiles:
 ```shell
-nim -d:ssl r dockerfilesgenerator.nim
+$ nimble run dockerfilesgenerator
 ```
 
 5. Commit, merge to master, tag the new version, and push:
@@ -53,7 +53,7 @@ git add . && git commit -m "Add 2.2.8" && git checkout master && git merge devel
 
 6. Generate manifest:
 ```shell
-nim r libraryfilegenerator.nim
+$ nimble run libraryfilegenerator
 ```
 
 7. Update the manifest in [official-images](https://github.com/docker-library/official-images/).
