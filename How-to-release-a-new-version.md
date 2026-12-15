@@ -48,12 +48,12 @@ $ nimble run dockerfilesgenerator
 
 5. Commit, merge to master, tag the new version, and push:
 ```shell
-git add . && git commit -m "Add 2.2.8" && git checkout master && git merge develop && git tag 2.2.8 && git push --all && git push --tags
+git checkout develop && git add . && git commit -m "Add 2.2.8" && git checkout master && git merge develop && git tag 2.2.8 && git push --all && git push --tags && git checkout develop
 ```
 
 6. Generate manifest:
 ```shell
-$ nimble run libraryfilegenerator
+nimble run libraryfilegenerator
 ```
 
 7. Update the manifest in [official-images](https://github.com/docker-library/official-images/).
